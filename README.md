@@ -62,16 +62,21 @@ The project includes 17 SQL queries for reporting, such as total sales by day, m
 Group of 5 UiTM students. [Add teammates' names only if they agree.]
 
 ## Screenshots
-### Homepage page
-![Booking page](screenshot/homepage.png)
+
+### Homepage
+![Homepage](screenshot/homepage.jpg)
+
 ### Booking page
-![Booking page](screenshot/booking.png)
+![Booking page](screenshot/booking.jpg)
+
 ### Payment page
-![Payment page](screenshot/payment.png)
+![Payment page](screenshot/payment.jpg)
+
 ### Receipt page
-![Receipt page](screenshot/receipt.png)
-### Chart page
-![Chart page](screenshot/total_sales_chart.png)
+![Receipt page](screenshot/receipt.jpg)
+
+### Sales chart
+![Sales chart](screenshot/total_sales_chart.jpg)
 
 ## Running the project
 
