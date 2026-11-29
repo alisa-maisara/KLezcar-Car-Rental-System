@@ -1,0 +1,18 @@
+# Database credentials (use dbrental.example.php as the template)
+dbrental.php
+
+# User-uploaded selfies and cars (may contain personal data)
+uploads/selfies/*
+!uploads/selfies/.gitkeep
+
+# Reports, course material and generated files
+*.pdf
+car_rental_receipt.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
