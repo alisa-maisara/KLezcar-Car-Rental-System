@@ -66,9 +66,9 @@ Group of 5 UiTM students. [Add teammates' names only if they agree.]
 ![Booking page](screenshot/homepage.png)
 ### Booking page
 ![Booking page](screenshot/booking.png)
-### payment page
+### Payment page
 ![Payment page](screenshot/payment.png)
-### receipt page
+### Receipt page
 ![Receipt page](screenshot/receipt.png)
 ### Chart page
 ![Chart page](screenshot/total_sales_chart.png)
